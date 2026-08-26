@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM</title>
+  <style>
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 250px;
+      max-width: 320px;
+      min-height: 615px;
+      max-height: 615px;
+      background-color: yellow;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 3px solid black;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .ball {
+       cursor: pointer;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid black;
+  display: inline-block;
+  margin-right: 5px;
+}
+.ball.red {
+  background-color: red;
+}
+
+.ball.blue {
+  background-color:black;
+}
+
+.ball.green {
+  background-color: green;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+  <div class="card-container">
+    <div class="card" style="width: 18rem;">
+      <div class="card-body">
+        <h5 class="card-title">Bike Riders</h5>
+        <img src="https://cdn.bikedekho.com/upload/userfiles/images/62b96575cf7f5.jpg?tr=w-420" alt="Bike Riders">
+        <h3 class="card-subtitle mb-2 text-body-secondary"> Classic 350</h3>
+        <p class="card-text">Four New Royal Enfield Classic 350 Customs Showcased Across India |</p>
+         <ul class="specs-list">
+          <li><strong>Fuel Tank:</strong> 13 Litres</li>
+          <li><strong>Mileage:</strong> 35 – 38 km/l (ARAI: ~41.5 km/l)</li>
+          <li><strong>Safety Stars:</strong> N/A (No 2-wheeler NCAP)</li>
+          <li><strong>Safety &amp; Braking:</strong> Dual-Channel ABS (300mm/270mm)</li>
+          <li><strong>Engine Specs:</strong> 349 cc, Air-Oil Cooled Engine</li>
+        </ul>
+        <div class="ball red"></div>
+      <div class="ball blue"></div>
+      <div class="ball green"></div>
+       <button type="button" class="btn">view details</button>
+      </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+      <div class="card-body">
+        <h5 class="card-title">Bike Riders</h5>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMncu38C5ouemdNjX1gpE5I5tTPKY9mNy2Nqjo9xc74KbCch6qcrL4drpl&s=10"
+          alt="Bike Riders">
+        <h3 class="card-subtitle mb-2 text-body-secondary"> >Military grad Green</h3>
+        <p class="card-text"Military Green Best Color In Royal Enfield Classic 350 Army Colour.</p>
+       <ul class="specs-list">
+          <li><strong>Fuel Tank:</strong> 13 Litres</li>
+          <li><strong>Mileage:</strong> 35 – 38 km/l (ARAI: ~41.5 km/l)</li>
+          <li><strong>Safety Stars:</strong> N/A (No 2-wheeler NCAP)</li>
+          <li><strong>Safety &amp; Braking:</strong> Dual-Channel ABS (300mm/270mm)</li>
+          <li><strong>Engine Specs:</strong> 349 cc, Air-Oil Cooled Engine</li>
+        </ul>
+        <div class="ball red"></div>
+      <div class="ball blue"></div>
+      <div class="ball green"></div>
+        <button type="button" class="btn">view details</button>
+      </div>
+    </div>
+   <div class="card" style="width: 18rem;">
+      <div class="card-body">
+        <h5 class="card-title">Bike Riders</h5>
+        <img src="https://media.zigcdn.com/media/content/2024/Jan/cover_65b0dca4ca20c.jpg" alt="Bike Riders">
+        <h3 class="card-subtitle mb-2 text-body-secondary">Bullet 350 </h3>
+        <p class="card-text">2024 Royal Enfield Bullet 350 New Colors Launched, Price: Rs 1,79,000, Gets Hand-painted
+          Pinstripes - ZigWheels.</p>
+           <ul class="specs-list">
+          <li><strong>Fuel Tank:</strong> 13 Litres</li>
+          <li><strong>Mileage:</strong> 35 – 38 km/l (ARAI: ~41.5 km/l)</li>
+          <li><strong>Safety Stars:</strong> N/A (No 2-wheeler NCAP)</li>
+          <li><strong>Safety &amp; Braking:</strong> Dual-Channel ABS (300mm/270mm)</li>
+          <li><strong>Engine Specs:</strong> 349 cc, Air-Oil Cooled Engine</li>
+        </ul>
+        <div class="ball red"></div>
+      <div class="ball blue"></div>
+      <div class="ball green"></div>
+        <button type="button" class="btn">view details</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    <script src="bike.js"></script>
+</body>
+
+</html>
